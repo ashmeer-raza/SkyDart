@@ -4,7 +4,7 @@ import { LogOut } from "lucide-react";
 
 const Navbar = () => {
   return (
-    <nav className="sticky top-0 z-50 bg-[#111111] border-b border-zinc-800">
+    <nav className="sticky top-0 z-50 bg-[#111111]  border-zinc-800 backdrop-blur-xl bg-zinc-950/60">
       <div className="max-w-7xl mx-auto h-16 px-8 flex items-center justify-between">
         {/* Logo */}
         <h1 className="text-2xl font-bold tracking-wide text-white cursor-pointer">
