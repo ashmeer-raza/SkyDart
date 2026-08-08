@@ -1,7 +1,11 @@
 import React from "react";
 import { Search } from "lucide-react";
+import { useProducApi } from "../hooks/productsHook";
 
 const Filter = () => {
+
+  let {filterProducts} = useProducApi()
+
   return (
     <div className="max-w-7xl mx-auto mb-8 flex flex-col md:flex-row items-center justify-between gap-5 rounded-2xl border border-zinc-800 bg-zinc-900 p-5">
       {/* Search */}
@@ -12,6 +16,7 @@ const Filter = () => {
         />
 
         <input
+        onChange={(e)=>filterProducts(e.target.value)}
           type="text"
           placeholder="Search products..."
           className="w-full rounded-xl border border-zinc-700 bg-zinc-950 py-3 pl-11 pr-4 text-white outline-none transition focus:border-amber-400"
